@@ -58,7 +58,7 @@ for i in range(segs):
     if i / segs < pct:
         b += R(293 + i * 20, 125, 17, 16, 'y', ex=f'style="animation:glow 2.4s ease-in-out infinite {i*.07:.2f}s"')
 b += TX(290, 168, f'{commits:,} COMMITS  /  NEXT LEVEL AT {hi:,}', 13, 'y', ls=2)
-st = [('APPS LIVE', '6', 'g'), ('DOWNLOADS', '1,300+', 'c'), ('SHOWCASES', '9', 'm')]
+st = [('APPS LIVE', '6', 'g'), ('DOWNLOADS', '4,500+', 'c'), ('SHOWCASES', '9', 'm')]
 for i, (lab, v, k) in enumerate(st):
     x = 250 + i * 232
     b += R(x, 184, 214, 58, 'bg', k, 2) + TX(x + 14, 217, v, 26, k) + TX(x + 14, 234, lab, 11, 'd', ls=2)
@@ -68,7 +68,7 @@ for i, (ch, lab, k) in enumerate(inv):
     x = 250 + i * 100
     b += R(x, 276, 30, 30, 'pn', k, 2) + TX(x + 15, 298, ch, 18, k, 'middle') + TX(x + 36, 296, lab, 10, 't', ls=1)
 b += TX(1166, 66, 'ACHIEVEMENTS', 12, 'd', 'end', 3)
-ach = [('1,000+ DOWNLOADS', 1, 'g'), ('AD MEDIATION LIVE', 1, 'c'), ('13-LANGUAGE APP', 1, 'm'), ('SUBSCRIPTIONS LIVE', 1, 'y'),
+ach = [('4,500+ DOWNLOADS', 1, 'g'), ('AD MEDIATION LIVE', 1, 'c'), ('13-LANGUAGE APP', 1, 'm'), ('SUBSCRIPTIONS LIVE', 1, 'y'),
        ('10,000 DOWNLOADS', 0, 'd'), ('FEATURED ON PLAY', 0, 'd')]
 for i, (lab, on, k) in enumerate(ach):
     y = 80 + i * 40

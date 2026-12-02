@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.jpg?v=1" alt="Ivaylo Zhivkov - Android developer" width="100%"/>
+<img src="assets/banner.jpg?v=2" alt="Ivaylo Zhivkov - Android developer" width="100%"/>
 
 <br/>
 
@@ -10,7 +10,7 @@
 
 <img src="assets/sec-rpg.jpg?v=1" alt="PLAYER" width="100%"/>
 
-<img src="assets/player.jpg?v=1" alt="Player card" width="100%"/>
+<img src="assets/player.jpg?v=2" alt="Player card" width="100%"/>
 
 <img src="assets/sec-city.jpg?v=1" alt="PROJECTS" width="100%"/>
 
