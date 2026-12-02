@@ -8,11 +8,11 @@
 
 [**Portfolio site: izstudio.web.app**](https://izstudio.web.app)
 
-<img src="assets/sec-rpg.svg?v=3" alt="PLAYER" width="100%"/>
+<img src="assets/sec-rpg.jpg?v=1" alt="PLAYER" width="100%"/>
 
 <img src="assets/player.jpg?v=1" alt="Player card" width="100%"/>
 
-<img src="assets/sec-city.svg?v=3" alt="CITY" width="100%"/>
+<img src="assets/sec-city.jpg?v=1" alt="PROJECTS" width="100%"/>
 
 Every building is a project. Click one to enter.
 
@@ -29,21 +29,21 @@ Every building is a project. Click one to enter.
 <a href="https://github.com/ivaylozhivkov88/vidin-fund-website"><img src="assets/card-9.jpg?v=1" width="33%" alt="vidin-fund-website"/></a>
 <br/>
 
-<img src="assets/sec-phones.svg?v=3" alt="SCREENS" width="100%"/>
+<img src="assets/sec-phones.jpg?v=1" alt="SCREENS" width="100%"/>
 
 <a href="https://github.com/ivaylozhivkov88/isa-shopping-assistant"><img src="assets/phone-1.jpg?v=1" width="16.5%" alt="isa-shopping-assistant"/></a><a href="https://github.com/ivaylozhivkov88/isa-shopping-assistant"><img src="assets/phone-2.jpg?v=1" width="16.5%" alt="isa-shopping-assistant"/></a><a href="https://github.com/ivaylozhivkov88/cryptodept-terminal"><img src="assets/phone-3.jpg?v=1" width="16.5%" alt="cryptodept-terminal"/></a><a href="https://github.com/ivaylozhivkov88/tarot-of-the-day"><img src="assets/phone-4.jpg?v=1" width="16.5%" alt="tarot-of-the-day"/></a><a href="https://github.com/ivaylozhivkov88/cleanx-max"><img src="assets/phone-5.jpg?v=1" width="16.5%" alt="cleanx-max"/></a><a href="https://github.com/ivaylozhivkov88/cleanx-max"><img src="assets/phone-6.jpg?v=1" width="16.5%" alt="cleanx-max"/></a>
 
-<img src="assets/sec-live.svg?v=3" alt="LIVE" width="100%"/>
+<img src="assets/sec-live.jpg?v=1" alt="LIVE" width="100%"/>
 
 <img src="assets/live.svg" alt="Live status" width="100%"/>
 
-<img src="assets/sec-stack.svg?v=3" alt="STACK" width="100%"/>
+<img src="assets/sec-stack.jpg?v=1" alt="STACK" width="100%"/>
 
 <img src="assets/stack.svg" alt="Stack" width="100%"/>
 
 Also in progress: [thornvael](https://github.com/ivaylozhivkov88/thornvael), a dark-fantasy real-time squad RPG for the browser.
 
-<img src="assets/sec-contact.svg?v=3" alt="CONTACT" width="100%"/>
+<img src="assets/sec-contact.jpg?v=1" alt="CONTACT" width="100%"/>
 
 [**izstudio.web.app**](https://izstudio.web.app)
 
