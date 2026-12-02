@@ -16,17 +16,17 @@
 
 Every building is a project. Click one to enter.
 
-<a href="https://github.com/ivaylozhivkov88/isa-shopping-assistant"><img src="assets/city-1.svg?v=3" width="33%" alt="isa-shopping-assistant"/></a>
-<a href="https://github.com/ivaylozhivkov88/cryptodept-terminal"><img src="assets/city-2.svg?v=3" width="33%" alt="cryptodept-terminal"/></a>
-<a href="https://github.com/ivaylozhivkov88/tarot-of-the-day"><img src="assets/city-3.svg?v=3" width="33%" alt="tarot-of-the-day"/></a>
+<a href="https://github.com/ivaylozhivkov88/isa-shopping-assistant"><img src="assets/card-1.jpg?v=1" width="33%" alt="isa-shopping-assistant"/></a>
+<a href="https://github.com/ivaylozhivkov88/cryptodept-terminal"><img src="assets/card-2.jpg?v=1" width="33%" alt="cryptodept-terminal"/></a>
+<a href="https://github.com/ivaylozhivkov88/tarot-of-the-day"><img src="assets/card-3.jpg?v=1" width="33%" alt="tarot-of-the-day"/></a>
 <br/>
-<a href="https://github.com/ivaylozhivkov88/sonirra-sleep-sounds"><img src="assets/city-4.svg?v=3" width="33%" alt="sonirra-sleep-sounds"/></a>
-<a href="https://github.com/ivaylozhivkov88/cleanx-max"><img src="assets/city-5.svg?v=3" width="33%" alt="cleanx-max"/></a>
-<a href="https://github.com/ivaylozhivkov88/bg-toll-speed"><img src="assets/city-6.svg?v=3" width="33%" alt="bg-toll-speed"/></a>
+<a href="https://github.com/ivaylozhivkov88/sonirra-sleep-sounds"><img src="assets/card-4.jpg?v=1" width="33%" alt="sonirra-sleep-sounds"/></a>
+<a href="https://github.com/ivaylozhivkov88/cleanx-max"><img src="assets/card-5.jpg?v=1" width="33%" alt="cleanx-max"/></a>
+<a href="https://github.com/ivaylozhivkov88/bg-toll-speed"><img src="assets/card-6.jpg?v=1" width="33%" alt="bg-toll-speed"/></a>
 <br/>
-<a href="https://github.com/ivaylozhivkov88/iz-studio-website"><img src="assets/city-7.svg?v=3" width="33%" alt="iz-studio-website"/></a>
-<a href="https://github.com/ivaylozhivkov88/neferas-fortune"><img src="assets/city-8.svg?v=3" width="33%" alt="neferas-fortune"/></a>
-<a href="https://github.com/ivaylozhivkov88/vidin-fund-website"><img src="assets/city-9.svg?v=3" width="33%" alt="vidin-fund-website"/></a>
+<a href="https://github.com/ivaylozhivkov88/iz-studio-website"><img src="assets/card-7.jpg?v=1" width="33%" alt="iz-studio-website"/></a>
+<a href="https://github.com/ivaylozhivkov88/neferas-fortune"><img src="assets/card-8.jpg?v=1" width="33%" alt="neferas-fortune"/></a>
+<a href="https://github.com/ivaylozhivkov88/vidin-fund-website"><img src="assets/card-9.jpg?v=1" width="33%" alt="vidin-fund-website"/></a>
 <br/>
 
 <img src="assets/sec-phones.svg?v=3" alt="SCREENS" width="100%"/>
