@@ -1,44 +1,54 @@
 <div align="center">
 
-<img src="assets/header.svg?v=2" alt="Ivaylo Zhivkov - Android developer" width="100%"/>
+<img src="assets/header.svg?v=3" alt="Ivaylo Zhivkov - Android developer" width="100%"/>
 
 <br/>
 
 **I build Android apps that do one job well, from the app and its backend to the store listing.**
 
-6 apps on Google Play · 1,300+ downloads · Bulgarian and English
-
 [**Portfolio site: izstudio.web.app**](https://izstudio.web.app)
 
-<img src="assets/sec-apps.svg" alt="APPS" width="100%"/>
+<img src="assets/sec-rpg.svg?v=3" alt="PLAYER" width="100%"/>
 
-Every app has its own look, taken from the product itself. Source code is private; each page shows the product, the screens and how it is built.
+<img src="assets/rpg.svg" alt="Player card" width="100%"/>
 
-<a href="https://github.com/ivaylozhivkov88/isa-shopping-assistant"><img src="assets/cards/isa.svg" width="49%" alt="isa-shopping-assistant"/></a>
-<a href="https://github.com/ivaylozhivkov88/cryptodept-terminal"><img src="assets/cards/cdt.svg" width="49%" alt="cryptodept-terminal"/></a>
-<br/>
-<a href="https://github.com/ivaylozhivkov88/tarot-of-the-day"><img src="assets/cards/tarot.svg" width="49%" alt="tarot-of-the-day"/></a>
-<a href="https://github.com/ivaylozhivkov88/sonirra-sleep-sounds"><img src="assets/cards/sonirra.svg?v=2" width="49%" alt="sonirra-sleep-sounds"/></a>
-<br/>
-<a href="https://github.com/ivaylozhivkov88/cleanx-max"><img src="assets/cards/cleanx.svg" width="49%" alt="cleanx-max"/></a>
-<a href="https://github.com/ivaylozhivkov88/bg-toll-speed"><img src="assets/cards/bgts.svg" width="49%" alt="bg-toll-speed"/></a>
-<br/>
-<a href="https://github.com/ivaylozhivkov88/iz-studio-website"><img src="assets/cards/izstudio.svg" width="49%" alt="iz-studio-website"/></a>
-<a href="https://github.com/ivaylozhivkov88/neferas-fortune"><img src="assets/cards/nefera.svg" width="49%" alt="neferas-fortune"/></a>
-<br/>
-<a href="https://github.com/ivaylozhivkov88/vidin-fund-website"><img src="assets/cards/fundsite.svg" width="49%" alt="vidin-fund-website"/></a>
+<img src="assets/sec-city.svg?v=3" alt="CITY" width="100%"/>
 
-<img src="assets/sec-stack.svg" alt="STACK" width="100%"/>
+Every building is a project. Click one to enter.
+
+<a href="https://github.com/ivaylozhivkov88/isa-shopping-assistant"><img src="assets/city-1.svg?v=3" width="33%" alt="isa-shopping-assistant"/></a>
+<a href="https://github.com/ivaylozhivkov88/cryptodept-terminal"><img src="assets/city-2.svg?v=3" width="33%" alt="cryptodept-terminal"/></a>
+<a href="https://github.com/ivaylozhivkov88/tarot-of-the-day"><img src="assets/city-3.svg?v=3" width="33%" alt="tarot-of-the-day"/></a>
+<br/>
+<a href="https://github.com/ivaylozhivkov88/sonirra-sleep-sounds"><img src="assets/city-4.svg?v=3" width="33%" alt="sonirra-sleep-sounds"/></a>
+<a href="https://github.com/ivaylozhivkov88/cleanx-max"><img src="assets/city-5.svg?v=3" width="33%" alt="cleanx-max"/></a>
+<a href="https://github.com/ivaylozhivkov88/bg-toll-speed"><img src="assets/city-6.svg?v=3" width="33%" alt="bg-toll-speed"/></a>
+<br/>
+<a href="https://github.com/ivaylozhivkov88/iz-studio-website"><img src="assets/city-7.svg?v=3" width="33%" alt="iz-studio-website"/></a>
+<a href="https://github.com/ivaylozhivkov88/neferas-fortune"><img src="assets/city-8.svg?v=3" width="33%" alt="neferas-fortune"/></a>
+<a href="https://github.com/ivaylozhivkov88/vidin-fund-website"><img src="assets/city-9.svg?v=3" width="33%" alt="vidin-fund-website"/></a>
+<br/>
+
+<img src="assets/sec-phones.svg?v=3" alt="SCREENS" width="100%"/>
+
+<a href="https://github.com/ivaylozhivkov88/isa-shopping-assistant"><img src="assets/phone-1.svg?v=3" width="16%" alt="isa-shopping-assistant"/></a>
+<a href="https://github.com/ivaylozhivkov88/isa-shopping-assistant"><img src="assets/phone-2.svg?v=3" width="16%" alt="isa-shopping-assistant"/></a>
+<a href="https://github.com/ivaylozhivkov88/cryptodept-terminal"><img src="assets/phone-3.svg?v=3" width="16%" alt="cryptodept-terminal"/></a>
+<a href="https://github.com/ivaylozhivkov88/tarot-of-the-day"><img src="assets/phone-4.svg?v=3" width="16%" alt="tarot-of-the-day"/></a>
+<a href="https://github.com/ivaylozhivkov88/cleanx-max"><img src="assets/phone-5.svg?v=3" width="16%" alt="cleanx-max"/></a>
+<a href="https://github.com/ivaylozhivkov88/cleanx-max"><img src="assets/phone-6.svg?v=3" width="16%" alt="cleanx-max"/></a>
+
+<img src="assets/sec-live.svg?v=3" alt="LIVE" width="100%"/>
+
+<img src="assets/live.svg" alt="Live status" width="100%"/>
+
+<img src="assets/sec-stack.svg?v=3" alt="STACK" width="100%"/>
 
 <img src="assets/stack.svg" alt="Stack" width="100%"/>
 
-<img src="assets/sec-progress.svg" alt="PROGRESS" width="100%"/>
-
-<img src="assets/progress.svg" alt="Portfolio progress" width="100%"/>
-
 Also in progress: [thornvael](https://github.com/ivaylozhivkov88/thornvael), a dark-fantasy real-time squad RPG for the browser.
 
-<img src="assets/sec-contact.svg" alt="CONTACT" width="100%"/>
+<img src="assets/sec-contact.svg?v=3" alt="CONTACT" width="100%"/>
 
 [**izstudio.web.app**](https://izstudio.web.app)
 
