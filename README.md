@@ -18,7 +18,7 @@ Every app has its own look, taken from the product itself. Source code is privat
 <a href="https://github.com/ivaylozhivkov88/cryptodept-terminal"><img src="assets/cards/cdt.svg" width="49%" alt="cryptodept-terminal"/></a>
 <br/>
 <a href="https://github.com/ivaylozhivkov88/tarot-of-the-day"><img src="assets/cards/tarot.svg" width="49%" alt="tarot-of-the-day"/></a>
-<a href="https://github.com/ivaylozhivkov88/sonirra-sleep-sounds"><img src="assets/cards/sonirra.svg" width="49%" alt="sonirra-sleep-sounds"/></a>
+<a href="https://github.com/ivaylozhivkov88/sonirra-sleep-sounds"><img src="assets/cards/sonirra.svg?v=2" width="49%" alt="sonirra-sleep-sounds"/></a>
 <br/>
 <a href="https://github.com/ivaylozhivkov88/cleanx-max"><img src="assets/cards/cleanx.svg" width="49%" alt="cleanx-max"/></a>
 <a href="https://github.com/ivaylozhivkov88/bg-toll-speed"><img src="assets/cards/bgts.svg" width="49%" alt="bg-toll-speed"/></a>
