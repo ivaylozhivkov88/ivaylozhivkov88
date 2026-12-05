@@ -28,6 +28,8 @@ Every building is a project. Click one to enter.
 <a href="https://github.com/ivaylozhivkov88/neferas-fortune"><img src="assets/card-8.jpg?v=1" width="33%" alt="neferas-fortune"/></a>
 <a href="https://github.com/ivaylozhivkov88/vidin-fund-website"><img src="assets/card-9.jpg?v=1" width="33%" alt="vidin-fund-website"/></a>
 <br/>
+<a href="https://github.com/ivaylozhivkov88/thornvael"><img src="assets/card-10.jpg?v=1" width="33%" alt="thornvael"/></a>
+<br/>
 
 <img src="assets/sec-phones.jpg?v=1" alt="SCREENS" width="100%"/>
 
@@ -40,8 +42,6 @@ Every building is a project. Click one to enter.
 <img src="assets/sec-stack.jpg?v=1" alt="STACK" width="100%"/>
 
 <img src="assets/stack.svg" alt="Stack" width="100%"/>
-
-Also in progress: [thornvael](https://github.com/ivaylozhivkov88/thornvael), a dark-fantasy real-time squad RPG for the browser.
 
 <img src="assets/sec-contact.jpg?v=1" alt="CONTACT" width="100%"/>
 
