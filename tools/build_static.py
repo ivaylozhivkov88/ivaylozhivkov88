@@ -51,9 +51,20 @@ def header():
     b += TX(56, 196, 'I build Android apps that do one job well —', 23, 'm')
     b += TX(56, 223, 'from the app and its backend to the store listing.', 23, 'm')
 
-    # accent rule that draws itself once
+    # accent rule that draws itself once, then carries a slow light wave
     b += L(56, 250, 700, 250, 'hr', 1)
     b += L(56, 250, 196, 250, 'a', 2, ex='style="animation:draw 1.1s ease-out both"')
+    b += ('<defs><linearGradient id="hw" x1="0" y1="0" x2="1" y2="0">'
+          '<stop offset="0" stop-color="#7FA8FF" stop-opacity="0"/>'
+          '<stop offset=".5" stop-color="#D6E3FF" stop-opacity="1"/>'
+          '<stop offset="1" stop-color="#7FA8FF" stop-opacity="0"/>'
+          '</linearGradient>'
+          '<clipPath id="hc"><rect x="56" y="246" width="644" height="8"/></clipPath></defs>')
+    b += ('<g clip-path="url(#hc)"><rect x="-160" y="249" width="150" height="3" '
+          'fill="url(#hw)" opacity=".85" style="animation:sweep 7s ease-in-out 2s infinite"/></g>')
+    # caret at the end of the tagline
+    b += ('<rect x="556" y="206" width="2.5" height="21" class="fa" '
+          'style="animation:caret 1.1s steps(1) infinite"/>')
 
     # stats, hairline-separated words
     x = 56
@@ -91,19 +102,7 @@ def header():
 
 
 # ---------------------------------------------------------------- project cards
-def cards():
-    os.makedirs('assets/cards', exist_ok=True)
-    for n, name, tag, chips, repo in PROJECTS:
-        w, h = 540, 264
-        b = R(0, 0, w, h, 'pn', 'hr', 1, rx=8)
-        b += R(24, 28, 18, 2.5, 'a')
-        b += TX(w - 24, 36, n + ' / 10', 12.5, 'd', 'end', 1.5, cls='mono')
-        b += TX(24, 124, esc(name), 38, 't', ls=-0.4, weight=600)
-        b += TX(24, 156, esc(tag), 21, 'm')
-        b += L(24, 190, w - 24, 190, 'hr', 1)
-        b += TX(24, 222, chips, 15.5, 'd', ls=1.4, cls='mono')
-        b += TX(w - 24, 222, 'OPEN  &#8599;', 15, 'a', 'end', 1.4, cls='mono')
-        write(f'assets/cards/{n}.svg', svg(w, h, b, name))
+# Project cards are built by tools/build_cards.py (art thumbnails + caption strip).
 
 
 # ---------------------------------------------------------------- stack
@@ -137,7 +136,6 @@ def contact():
 
 
 header()
-cards()
 stack()
 contact()
 

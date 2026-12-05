@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg?v=3" alt="Ivaylo Zhivkov — independent Android developer" width="100%"/>
+<img src="assets/header.svg?v=5" alt="Ivaylo Zhivkov — independent Android developer" width="100%"/>
 
 <br/><br/>
 
@@ -14,30 +14,30 @@
 
 <br/>
 
-<img src="assets/sec-projects.svg?v=3" alt="Projects" width="100%"/>
+<img src="assets/sec-projects.svg?v=5" alt="Projects" width="100%"/>
 
 Ten showcases, each one shipped or being shipped. Every card opens the repository — the code itself stays private, the engineering does not.
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/ivaylozhivkov88/isa-shopping-assistant"><img src="assets/cards/01.svg?v=3" width="100%" alt="ISA — grocery price comparison"/></a></td>
-<td width="50%"><a href="https://github.com/ivaylozhivkov88/cryptodept-terminal"><img src="assets/cards/02.svg?v=3" width="100%" alt="CryptoDept Terminal"/></a></td>
+<td width="50%"><a href="https://github.com/ivaylozhivkov88/isa-shopping-assistant"><img src="assets/cards/01.svg?v=5" width="100%" alt="ISA — grocery price comparison"/></a></td>
+<td width="50%"><a href="https://github.com/ivaylozhivkov88/cryptodept-terminal"><img src="assets/cards/02.svg?v=5" width="100%" alt="CryptoDept Terminal"/></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/ivaylozhivkov88/tarot-of-the-day"><img src="assets/cards/03.svg?v=3" width="100%" alt="Tarot of the Day"/></a></td>
-<td width="50%"><a href="https://github.com/ivaylozhivkov88/sonirra-sleep-sounds"><img src="assets/cards/04.svg?v=3" width="100%" alt="Sonirra"/></a></td>
+<td width="50%"><a href="https://github.com/ivaylozhivkov88/tarot-of-the-day"><img src="assets/cards/03.svg?v=5" width="100%" alt="Tarot of the Day"/></a></td>
+<td width="50%"><a href="https://github.com/ivaylozhivkov88/sonirra-sleep-sounds"><img src="assets/cards/04.svg?v=5" width="100%" alt="Sonirra"/></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/ivaylozhivkov88/cleanx-max"><img src="assets/cards/05.svg?v=3" width="100%" alt="CleanX MAX"/></a></td>
-<td width="50%"><a href="https://github.com/ivaylozhivkov88/bg-toll-speed"><img src="assets/cards/06.svg?v=3" width="100%" alt="BG Toll Speed"/></a></td>
+<td width="50%"><a href="https://github.com/ivaylozhivkov88/cleanx-max"><img src="assets/cards/05.svg?v=5" width="100%" alt="CleanX MAX"/></a></td>
+<td width="50%"><a href="https://github.com/ivaylozhivkov88/bg-toll-speed"><img src="assets/cards/06.svg?v=5" width="100%" alt="BG Toll Speed"/></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/ivaylozhivkov88/iz-studio-website"><img src="assets/cards/07.svg?v=3" width="100%" alt="IZ Studio"/></a></td>
-<td width="50%"><a href="https://github.com/ivaylozhivkov88/neferas-fortune"><img src="assets/cards/08.svg?v=3" width="100%" alt="Nefera's Fortune"/></a></td>
+<td width="50%"><a href="https://github.com/ivaylozhivkov88/iz-studio-website"><img src="assets/cards/07.svg?v=5" width="100%" alt="IZ Studio"/></a></td>
+<td width="50%"><a href="https://github.com/ivaylozhivkov88/neferas-fortune"><img src="assets/cards/08.svg?v=5" width="100%" alt="Nefera's Fortune"/></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/ivaylozhivkov88/vidin-fund-website"><img src="assets/cards/09.svg?v=3" width="100%" alt="Vidin Fund"/></a></td>
-<td width="50%"><a href="https://github.com/ivaylozhivkov88/thornvael"><img src="assets/cards/10.svg?v=3" width="100%" alt="Thornvael"/></a></td>
+<td width="50%"><a href="https://github.com/ivaylozhivkov88/vidin-fund-website"><img src="assets/cards/09.svg?v=5" width="100%" alt="Vidin Fund"/></a></td>
+<td width="50%"><a href="https://github.com/ivaylozhivkov88/thornvael"><img src="assets/cards/10.svg?v=5" width="100%" alt="Thornvael"/></a></td>
 </tr>
 </table>
 
@@ -80,7 +80,7 @@ Ten showcases, each one shipped or being shipped. Every card opens the repositor
 
 <br/>
 
-<img src="assets/sec-screens.svg?v=3" alt="Screens" width="100%"/>
+<img src="assets/sec-screens.svg?v=5" alt="Screens" width="100%"/>
 
 <div align="center">
 
@@ -92,7 +92,7 @@ Ten showcases, each one shipped or being shipped. Every card opens the repositor
 
 <br/>
 
-<img src="assets/sec-live.svg?v=3" alt="Live" width="100%"/>
+<img src="assets/sec-live.svg?v=5" alt="Live" width="100%"/>
 
 <img src="assets/rpg.svg" alt="Progress: level, commits and shipped work" width="100%"/>
 
@@ -102,13 +102,13 @@ Ten showcases, each one shipped or being shipped. Every card opens the repositor
 
 <br/>
 
-<img src="assets/sec-stack.svg?v=3" alt="Stack" width="100%"/>
+<img src="assets/sec-stack.svg?v=5" alt="Stack" width="100%"/>
 
 <img src="assets/stack.svg" alt="Stack: Android, backend, web, quality" width="100%"/>
 
 <br/>
 
-<img src="assets/sec-contact.svg?v=3" alt="Contact" width="100%"/>
+<img src="assets/sec-contact.svg?v=5" alt="Contact" width="100%"/>
 
 <img src="assets/contact.svg" alt="Contact — ivaylozhivkov88@gmail.com" width="100%"/>
 

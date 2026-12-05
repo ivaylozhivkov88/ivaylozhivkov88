@@ -4,9 +4,6 @@
 DARK = dict(bg="#070A11", pn="#0C111B", ln="#232C3F", hr="#1A2130",
             t="#ECF0F8", m="#8B94A9", d="#5B6478",
             a="#7FA8FF", g="#4FE0A1", w="#E7C49B")
-LIGHT = dict(bg="#F7F8FB", pn="#FFFFFF", ln="#D5DBE7", hr="#E4E8F0",
-             t="#0D1424", m="#5A6478", d="#8891A3",
-             a="#3B63D8", g="#0B8A5C", w="#9A6A28")
 
 SANS = "Inter,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,'SF Mono',SFMono-Regular,Consolas,'Liberation Mono',monospace"
@@ -17,13 +14,13 @@ def css():
         return ''.join(f'.f{k}{{fill:{v}}}.s{k}{{stroke:{v}}}' for k, v in p.items())
     return ("<style>"
             f".sans{{font-family:{SANS}}}.mono{{font-family:{MONO}}}"
-            + block(DARK)
-            + "@media (prefers-color-scheme: light){" + block(LIGHT) + "}"
+            + block(DARK) +
             "@keyframes draw{from{stroke-dasharray:0 1200}to{stroke-dasharray:1200 0}}"
             "@keyframes caret{0%,49%{opacity:1}50%,100%{opacity:0}}"
             "@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}"
             "@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}"
             "@keyframes sweep{0%{transform:translateX(-260px)}55%,100%{transform:translateX(1260px)}}"
+            "@keyframes shimmer{0%{transform:translateX(0)}100%{transform:translateX(760px)}}"
             "@media (prefers-reduced-motion: reduce){*{animation:none!important}}"
             "</style>")
 
