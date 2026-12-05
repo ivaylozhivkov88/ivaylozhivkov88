@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="54" viewBox="0 0 216 54" role="img" aria-label="STUDIO SITE">
+<style>
+.t{font-family:'Segoe UI',Roboto,system-ui,Arial,sans-serif;font-weight:600;font-size:13px;letter-spacing:2.1px}
+</style>
+<defs><filter id="b" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<rect x="1" y="1" width="214" height="52" rx="26" fill="#0C111B"/>
+<rect x="1" y="1" width="214" height="52" rx="26" fill="none" stroke="#232C3F" stroke-width="1.4"/>
+<rect x="1" y="1" width="214" height="52" rx="26" fill="none" stroke="#7FA8FF" stroke-width="8" stroke-linecap="round" opacity=".33" filter="url(#b)" stroke-dasharray="28 493.6" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" from="0" to="-493.6" dur="5.5s" repeatCount="indefinite"/></rect>
+<rect x="1" y="1" width="214" height="52" rx="26" fill="none" stroke="#EAF1FF" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="28 493.6" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" from="0" to="-493.6" dur="5.5s" repeatCount="indefinite"/></rect>
+<text x="24" y="33" class="t" fill="#ECF0F8">STUDIO SITE</text>
+<path d="M180 27 l7 -7 M187 20 l0 8 M187 20 l-8 0" fill="none" stroke="#7FA8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

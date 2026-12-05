@@ -8,7 +8,12 @@
 
 <br/><br/>
 
-<a href="https://ivaylozhivkov88.github.io/profile/"><b>Open the interactive card&nbsp;↗</b></a> &nbsp;·&nbsp; <a href="https://izstudio.web.app">izstudio.web.app</a> &nbsp;·&nbsp; <a href="mailto:ivaylozhivkov88@gmail.com">email</a>
+<p align="center">
+  <a href="https://ivaylozhivkov88.github.io/profile/"><img src="assets/buttons/card.svg?v=1" height="54" alt="Open the interactive profile card"/></a>&ensp;
+  <a href="https://github.com/ivaylozhivkov88"><img src="assets/buttons/github.svg?v=1" height="54" alt="GitHub"/></a>&ensp;
+  <a href="https://izstudio.web.app"><img src="assets/buttons/studio.svg?v=1" height="54" alt="Studio site"/></a>&ensp;
+  <a href="mailto:ivaylozhivkov88@gmail.com"><img src="assets/buttons/email.svg?v=1" height="54" alt="Email"/></a>
+</p>
 
 </div>
 
