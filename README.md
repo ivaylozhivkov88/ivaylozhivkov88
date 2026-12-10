@@ -8,6 +8,10 @@
 
 <br/><br/>
 
+Open to remote Android roles and freelance work · <a href="mailto:ivaylozhivkov14@gmail.com">Email</a> · <a href="https://bg.linkedin.com/in/ivaylo-zhivkov-41304240b">LinkedIn</a>
+
+<br/><br/>
+
 <p align="center">
   <a href="https://ivaylozhivkov88.github.io/profile/"><img src="assets/buttons/card.svg?v=1" height="54" alt="Open the interactive profile card"/></a>&ensp;
   <a href="https://github.com/ivaylozhivkov88"><img src="assets/buttons/github.svg?v=1" height="54" alt="GitHub"/></a>&ensp;
@@ -21,7 +25,7 @@
 
 <img src="assets/sec-projects.svg?v=5" alt="Projects" width="100%"/>
 
-Ten showcases, each one shipped or being shipped. Every card opens the repository — the code itself stays private, the engineering does not.
+Thirteen repositories, ten of them showcased below, each one shipped or being shipped. Every card opens the repository — the code itself stays private, the engineering does not.
 
 <table>
 <tr>
